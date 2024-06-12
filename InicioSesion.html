@@ -3,25 +3,82 @@
 <head>
     <title>R&T</title>
     <link rel="icon" href="Sources/LogoR&T.png" type="image/png">
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        .container {
+            width: 300px;
+            padding: 16px;
+            background-color: white;
+            margin: 0 auto;
+            margin-top: 100px;
+            border: 3px solid #f1f1f1;
+            border-radius: 10px;
+        }
+        
+        input[type=text], input[type=password] {
+            width: 100%;
+            padding: 15px;
+            margin: 5px 0 22px 0;
+            display: inline-block;
+            border: none;
+            background: #f1f1f1;
+        }
+        
+        input[type=text]:focus, input[type=password]:focus {
+            background-color: #ddd;
+            outline: none;
+        }
+        
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 14px 20px;
+            margin: 8px 0;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            opacity: 0.9;
+        }
+        
+        button:hover {
+            opacity:1;
+        }
+        
+        .cancelbtn {
+            padding: 14px 20px;
+            background-color: #f44336;
+        }
+        
+        .cancelbtn, .psw {
+            float: left;
+            width: 50%;
+        }
+        
+        .container::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+        
+        </style>
 </head>
-<body>
-    <h2>Inicio de sesión</h2>
-
-    <form action="/submit_login" method="post">
-        <div class="container">
-            <label for="uname"><b>Nombre de usuario</b></label>
-            <input type="text" placeholder="Ingresa tu nombre de usuario" name="uname" required>
-            <p>&nbsp;</p>
-            <label for="psw"><b>Contraseña</b></label>
-            <input type="password" placeholder="Ingresa tu contraseña" name="psw" required>
-            <p>&nbsp;</p>
-            <button type="submit">Iniciar sesión</button>
-        </div>
-        <p>&nbsp;</p>
-        <div class="container" style="background-color:#f1f1f1">
+<form action="/submit_login" method="post">
+    <div class="container">
+        <h1>INICIO DE SESION</h1>
+        <label for="uname"><b>Nombre de usuario</b></label>
+        <input type="text" placeholder="Ingresa tu nombre de usuario" name="uname" required>
+        <label for="psw"><b>Contraseña</b></label>
+        <input type="password" placeholder="Ingresa tu contraseña" name="psw" required>
+        <button type="submit">Iniciar sesión</button>
+        <div style="background-color:#f1f1f1">
             <button type="button" class="cancelbtn"><a href="filas.html">Cancelar</a></button>
-            <span class="psw">Olvidaste tu <a href="#">contraseña?</a></span>
+            <span class="psw"><a href="#">Olvidaste tu contraseña?</a></span>
         </div>
-    </form>
+    </div>
+</form>
+
 </body>
 </html>
